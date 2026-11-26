@@ -1,6 +1,6 @@
 ---
 name: decolar-trip
-description: Use when the user wants to search Decolar (decolar.com) for a trip - cheapest flight (fixed dates or flexible period/"sem data"/"qualquer semana de dezembro"), cheapest well-rated hotels, flight+hotel package vs buying separately, car rental, tours - and wants real prices with working Decolar links. Triggers: "busca na decolar", "viagem para X", "voo mais barato", "pacote mais barato", "hotel + voo", "aluguel de carro em X", "/decolar-trip".
+description: 'Use when the user wants to search Decolar (decolar.com) for a trip - cheapest flight (fixed dates or flexible period/"sem data"/"qualquer semana de dezembro"), cheapest well-rated hotels, flight+hotel package vs buying separately, car rental, tours - and wants real prices with working Decolar links. Triggers: "busca na decolar", "viagem para X", "voo mais barato", "pacote mais barato", "hotel + voo", "aluguel de carro em X", "/decolar-trip".'
 ---
 
 # Decolar Trip
